@@ -257,4 +257,16 @@ export const servers: MCPServer[] = [
     trendingRank: 7,
     growthPercent: 87,
   },
+  {
+    id: "16",
+    name: "Agent QA",
+    description: "Natural-language web and mobile regression testing with persistent test memory and run evidence.",
+    category: "browser",
+    stars: 844,
+    forks: 13,
+    lastUpdated: "2026-08-03",
+    securityStatus: "unverified",
+    sdkSupport: ["TypeScript"],
+    installCommand: "npx -y agent-qa mcp",
+  },
 ];
