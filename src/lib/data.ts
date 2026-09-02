@@ -257,4 +257,16 @@ export const servers: MCPServer[] = [
     trendingRank: 7,
     growthPercent: 87,
   },
+  {
+    id: "16",
+    name: "BulkPublish MCP",
+    description: "Batch social media planning, review, scheduling, and publishing for AI agents.",
+    category: "communication",
+    stars: 1,
+    forks: 0,
+    lastUpdated: "2026-09-02",
+    securityStatus: "unverified",
+    sdkSupport: ["API", "MCP"],
+    installCommand: "Remote MCP: https://mcp.bulkpublish.com/mcp (docs: https://app.bulkpublish.com/docs)",
+  },
 ];
